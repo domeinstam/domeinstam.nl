@@ -207,8 +207,8 @@ collections:
               - { label: Linktekst, name: link_tekst, widget: string }
               - { label: Linkadres, name: link_url, widget: string }
 
-          - label: App – Atempo
-            name: atempo
+          - label: App – Luritma
+            name: luritma
             widget: object
             collapsed: true
             fields:

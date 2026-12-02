@@ -77,7 +77,7 @@ verhaal:
     - titel: De merken
       tekst: Met PhytoForsan en Health of Nature kwamen product- en merkontwikkeling, positionering, handel en distributie erbij.
     - titel: Digitale innovatie
-      tekst: 'Een brede, praktische IT-achtergrond bracht me bij automatisering en AI. Nu bouw ik toepassingen: voor het bedrijf, zoals Antwoorden Adviesdrogisterij.nl, en vanuit eigen interesse, zoals Atempo en Restavia.'
+      tekst: 'Een brede, praktische IT-achtergrond bracht me bij automatisering en AI. Nu bouw ik toepassingen: voor het bedrijf, zoals Antwoorden Adviesdrogisterij.nl, en vanuit eigen interesse, zoals Luritma en Restavia.'
   verbindt_titel: Wat alles verbindt
   verbindt_alineas:
     - 'Mijn achtergrond is breed: ondernemen in detailhandel en e-commerce, een juridische opleiding en een praktische IT-achtergrond. Wat die kanten verbindt, is nieuwsgierigheid.'
@@ -103,7 +103,7 @@ gezondheid:
   alineas:
     - Gezondheid loopt als een rode draad door mijn leven en loopbaan. Twintig jaar in de gezondheidsbranche, waarvan vele jaren in de drogisterij, gaven me een brede basis in zelfzorg, gezondheidsproducten en voedingssupplementen.
     - 'Mijn belangstelling reikt verder dan het vak. Ook in mijn eigen tijd verdiep ik me in voeding, leefstijl en preventie, natuurgeneeswijzen, beweging, ademhaling en herstel. Vooral de samenhang boeit me: hoe het lichaam werkt en hoe die onderdelen op elkaar inwerken.'
-    - Die nieuwsgierigheid zit ook in mijn digitale projecten. Met Atempo en Restavia onderzoek ik hoe technologie bewegen, herstel en ontspanning praktisch en toegankelijk kan maken. Het zijn eigen projecten in ontwikkeling, geen medische toepassingen.
+    - Die nieuwsgierigheid zit ook in mijn digitale projecten. Met Luritma en Restavia onderzoek ik hoe technologie bewegen, herstel en ontspanning praktisch en toegankelijk kan maken. Het zijn eigen projecten in ontwikkeling, geen medische toepassingen.
   onderwerpen:
     - Voeding
     - Leefstijl & preventie
@@ -159,14 +159,14 @@ healthofnature:
   extra: Hier komen twintig jaar branche-ervaring samen met inkoop, leveranciersrelaties, groothandel, merkpositionering en commerciële bedrijfsvoering.
   link_tekst: healthofnature.nl
   link_url: https://www.healthofnature.nl/
-atempo:
+luritma:
   label: Gezondheid & beweging
   status: In ontwikkeling
-  naam: Atempo
+  naam: Luritma
   slogan: Move. Recover. Grow.
   tekst: Een persoonlijke trainingsapp voor hardlopen, kracht, mobiliteit en herstel. Ontstaan uit mijn eigen belangstelling voor bewegen en herstel.
-  knop: Open Atempo
-  meer: Ontdek Atempo
+  knop: Open Luritma
+  meer: Ontdek Luritma
 restavia:
   label: Ontspanning
   status: In ontwikkeling

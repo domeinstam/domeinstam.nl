@@ -573,13 +573,12 @@ footer p{margin:0}
       <article class="biz reveal">
         <div>
           <ul class="tags"><li class="tag status">{{ t.antwoorden.status | escape }}</li></ul>
-          <h3><a href="https://apps.domeinstam.nl/Antwoorden-Adviesdrogisterij.nl/">{{ t.antwoorden.naam | escape }}</a></h3>
+          <h3>{{ t.antwoorden.naam | escape }}</h3>
           <p class="slogan">{{ t.antwoorden.slogan | escape }}</p>
 {% for a in t.antwoorden.alineas %}          <p class="desc">{{ a | escape }}</p>
 {% endfor %}          <div>
             <span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>{{ t.antwoorden.slot | escape }}</span>
           </div>
-          <span class="cta" aria-hidden="true">{{ t.antwoorden.knop | escape }} <span class="arr">→</span></span>
           <p class="fine">{{ t.antwoorden.kleine_lettertjes | escape }}</p>
         </div>
         <ol class="flow" aria-label="Zo werkt het hulpmiddel">

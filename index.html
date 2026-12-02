@@ -148,6 +148,7 @@ a{color:inherit}
 .luritma{background:radial-gradient(120% 90% at 100% 0%,#0B4B6E 0%,var(--luritma) 55%);color:#EAF3F6}
 .luritma .tag{background:rgba(255,255,255,.12);color:#DDF0F3}
 .luritma .tag.status{background:#F3D9A6;color:#4A3205}
+.luritma h3 .maan{width:.62em;height:.62em;margin-left:.16em;vertical-align:.04em;fill:#F3D9A6;filter:drop-shadow(0 0 .14em rgba(243,217,166,.45))}
 .luritma .slogan{color:#9FD9DF}
 .luritma .cta{background:#EAF3F6;color:var(--luritma)}
 
@@ -548,7 +549,7 @@ footer p{margin:0}
         <article class="feat luritma reveal">
           <div class="feat-text">
             <ul class="tags"><li class="tag">{{ t.luritma.label | escape }}</li><li class="tag status">{{ t.luritma.status | escape }}</li></ul>
-            <h3><a href="https://atempo.web.app/">{{ t.luritma.naam | escape }}</a></h3>
+            <h3><a href="https://atempo.web.app/">{{ t.luritma.naam | escape }}<svg class="maan" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 2.6A10 10 0 1 1 8.5 21.4A10 10 0 0 0 8.5 2.6Z"/></svg></a></h3>
             <p class="slogan">{{ t.luritma.slogan | escape }}</p>
             <p class="desc">{{ t.luritma.tekst | escape }}</p>
             <span class="cta" aria-hidden="true">{{ t.luritma.knop | escape }} <span class="arr">→</span></span>

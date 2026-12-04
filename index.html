@@ -208,6 +208,19 @@ a{color:inherit}
 .biz.sun .flow{margin-top:1.75rem;align-self:start}
 .biz.sun .phone{position:relative;z-index:1;margin-top:0;margin-bottom:-7rem;align-self:end}
 .biz.sun:hover .phone{transform:translateY(-8px)}
+/* computer: tekst links, telefoon rechts, de vier stappen naast elkaar eronder */
+.biz.sun>.flow{margin-top:0}
+@media (min-width:56rem){
+.biz.sun{grid-template-areas:"tekst tel" "stappen stappen"}
+.biz.sun>div{grid-area:tekst}
+.biz.sun .phone{grid-area:tel;align-self:center;margin-bottom:0;width:15.5rem}
+.biz.sun>.flow{grid-area:stappen;grid-template-columns:repeat(4,1fr)}
+/* rondje boven de tekst, zodat het lijntje vrij loopt */
+.biz.sun>.flow li{grid-template-columns:1fr;gap:.65rem;align-content:start;padding:.8rem 1rem .95rem}
+/* lijntje van rondje naar rondje, stopt bij het laatste */
+.biz.sun>.flow li:not(:last-child)::after{left:calc(1rem + .05rem + .8rem);top:calc(.8rem + .8rem - .75px);width:calc(100% + .75rem + 2px);height:1.5px}
+.biz.sun>.flow li:nth-child(1)::after{background:linear-gradient(90deg,#E0A030,#C38825)}.biz.sun>.flow li:nth-child(2)::after{background:linear-gradient(90deg,#C38825,#A76F1A)}.biz.sun>.flow li:nth-child(3)::after{background:linear-gradient(90deg,#A76F1A,#8A570F)}
+}
 .biz-sec{background:var(--paper);border-top:1px solid var(--line)}
 .brands{list-style:none;margin:0;padding:0;display:grid;gap:1.25rem}
 @media (min-width:60rem){.brands{grid-template-columns:repeat(3,1fr)}}
@@ -602,11 +615,11 @@ footer p{margin:0}
             <span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>{{ t.onlysun.slot | escape }}</span>
           </div>
 {% if t.onlysun.bijgewerkt %}          <p class="fine">{{ t.onlysun.bijgewerkt | escape }}</p>
-{% endif %}          <ol class="flow" aria-label="Zo werkt {{ t.onlysun.naam | escape }}">
-{% for s in t.onlysun.stappen %}            <li><div><b>{{ s.titel | escape }}</b><span>{{ s.tekst | escape }}</span></div></li>
-{% endfor %}          </ol>
-        </div>
-        <figure class="phone"><img src="img/onlysun.jpg?v=4" width="585" height="1170" loading="lazy" decoding="async" alt="Voorbeeld van het Only Sun-dashboard op een telefoon: de zon levert 4,6 kW, waarvan 3,4 kW naar de auto gaat en 0,6 kW terug naar het net, met daaronder het vermogen van vandaag en het weer."></figure>
+{% endif %}        </div>
+        <ol class="flow" aria-label="Zo werkt {{ t.onlysun.naam | escape }}">
+{% for s in t.onlysun.stappen %}          <li><div><b>{{ s.titel | escape }}</b><span>{{ s.tekst | escape }}</span></div></li>
+{% endfor %}        </ol>
+        <figure class="phone"><img src="img/onlysun.jpg?v=5" width="585" height="1170" loading="lazy" decoding="async" alt="Schermafbeelding van het Only Sun-dashboard op een telefoon: energiestromen tussen zon, net, woning en auto, het vermogen van vandaag en het weer."></figure>
       </article>
 
     </div>

@@ -204,6 +204,8 @@ collections:
               - { label: Kernzin (schuin), name: kern, widget: text }
               - { label: Tekst, name: tekst, widget: text }
               - { label: Extra alinea (lichter), name: extra, widget: text, required: false }
+              - { label: Statuslabel, name: status_label, widget: string, required: false }
+              - { label: Statustekst (leeg = geen statusblok), name: status, widget: text, required: false }
               - { label: Linktekst, name: link_tekst, widget: string }
               - { label: Linkadres, name: link_url, widget: string }
 

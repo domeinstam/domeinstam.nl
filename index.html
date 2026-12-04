@@ -529,7 +529,7 @@ footer p{margin:0}
         </li>
         <li class="reveal">
           <article class="brand-card" aria-labelledby="h-hon">
-            <div class="b-visual ad-panel panel-hon"><figure class="browser"><span class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="img/hon-webshop.jpg?v=2" width="800" height="448" loading="lazy" decoding="async" alt="Bovenkant van de webshop healthofnature.nl met menu en Natural Green Chlorella."></figure></div>
+            <div class="b-visual ad-panel panel-hon"><figure class="browser"><span class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="img/hon-webshop.jpg?v=3" width="800" height="448" loading="lazy" decoding="async" alt="Bovenkant van de vernieuwde webshop van Health of Nature met menu en Natural Green Chlorella."></figure></div>
             <div class="b-body">
               <img class="b-mark" src="img/hon-logo.png" width="400" height="129" loading="lazy" decoding="async" alt="Logo Health of Nature">
               <p class="v-tags">{{ t.healthofnature.labels | escape }}</p>
@@ -537,6 +537,7 @@ footer p{margin:0}
               <p class="b-lead">{{ t.healthofnature.kern | escape }}</p>
               <p>{{ t.healthofnature.tekst | escape }}</p>
 {% if t.healthofnature.extra %}              <p class="v-quiet">{{ t.healthofnature.extra | escape }}</p>
+{% endif %}{% if t.healthofnature.status %}              <p class="v-status"><span class="v-badge">{{ t.healthofnature.status_label | escape }}</span> {{ t.healthofnature.status | escape }}</p>
 {% endif %}              <a class="v-link ul" href="{{ t.healthofnature.link_url | escape }}" rel="noopener">{{ t.healthofnature.link_tekst | escape }} <span aria-hidden="true">↗</span></a>
             </div>
           </article>

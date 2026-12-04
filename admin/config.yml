@@ -203,6 +203,12 @@ collections:
               - { label: Naam, name: naam, widget: string }
               - { label: Kernzin (schuin), name: kern, widget: text }
               - { label: Tekst, name: tekst, widget: text }
+              - label: Onderwerpen (labels onder de tekst)
+                name: onderwerpen
+                widget: list
+                required: false
+                label_singular: onderwerp
+                field: { label: Onderwerp, name: onderwerp, widget: string }
               - { label: Extra alinea (lichter), name: extra, widget: text, required: false }
               - { label: Statuslabel, name: status_label, widget: string, required: false }
               - { label: Statustekst (leeg = geen statusblok), name: status, widget: text, required: false }

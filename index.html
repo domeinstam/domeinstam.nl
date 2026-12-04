@@ -183,7 +183,7 @@ a{color:inherit}
 .biz .fine{font-size:.82rem;color:#A9A396;margin-top:1rem}
 
 .flow{list-style:none;margin:0;padding:0;position:relative;display:grid;gap:.75rem;align-self:center;counter-reset:f}
-.flow::before{content:"";position:absolute;left:calc(1px + .75rem + .05rem + .8rem - .75px);top:1.2rem;bottom:1.2rem;width:1.5px;background:linear-gradient(#5C6B5E,#C98A3A)}
+/* verbindingslijn: per stap van het midden van het ene rondje naar het volgende, zodat hij bij het laatste rondje stopt */.flow li:not(:last-child)::after{content:"";position:absolute;left:calc(.75rem + .05rem + .8rem - .75px);top:1.6rem;height:calc(100% + .75rem + 2px);width:1.5px;background:#C98A3A}.flow li:nth-child(1)::after{background:linear-gradient(#5C6B5E,#807552)}.flow li:nth-child(2)::after{background:linear-gradient(#807552,#A58046)}.flow li:nth-child(3)::after{background:linear-gradient(#A58046,#C98A3A)}
 .flow li{position:relative;display:grid;grid-template-columns:2.3rem 1fr;gap:.9rem;align-items:start;background:rgba(236,230,218,.05);border:1px solid rgba(236,230,218,.12);border-radius:14px;padding:.8rem 1rem .8rem .75rem}
 .flow li::before{counter-increment:f;content:counter(f);display:grid;place-items:center;width:1.6rem;height:1.6rem;margin-left:.05rem;border-radius:50%;background:#17211D;border:1.5px solid #8C9A8E;font:600 .78rem var(--sans);color:#ECE6DA;position:relative;z-index:1}
 .flow b{display:block;font-weight:600;font-size:.95rem}
@@ -201,7 +201,7 @@ a{color:inherit}
 .biz.sun .desc{color:#3D3420}
 .biz.sun .lock{color:#2A2110;border-color:rgba(42,33,16,.3)}
 .biz.sun .fine{color:#6B5B36}
-.biz.sun .flow::before{background:linear-gradient(#E0A030,#8A570F)}
+.biz.sun .flow li:nth-child(1)::after{background:linear-gradient(#E0A030,#C38825)}.biz.sun .flow li:nth-child(2)::after{background:linear-gradient(#C38825,#A76F1A)}.biz.sun .flow li:nth-child(3)::after{background:linear-gradient(#A76F1A,#8A570F)}
 .biz.sun .flow li{background:rgba(255,252,246,.6);border-color:rgba(138,87,15,.25)}
 .biz.sun .flow li::before{background:#FFF4D6;border-color:#C98A3A;color:#2A2110}
 .biz.sun .flow span{color:#5A4C2C}
@@ -536,7 +536,10 @@ footer p{margin:0}
               <h3 id="h-hon" class="v-name">{{ t.healthofnature.naam | escape }}</h3>
               <p class="b-lead">{{ t.healthofnature.kern | escape }}</p>
               <p>{{ t.healthofnature.tekst | escape }}</p>
-{% if t.healthofnature.extra %}              <p class="v-quiet">{{ t.healthofnature.extra | escape }}</p>
+{% if t.healthofnature.onderwerpen %}              <ul class="b-chips" aria-label="Betrokken bij">
+                {% for o in t.healthofnature.onderwerpen %}<li>{{ o | escape }}</li>{% endfor %}
+              </ul>
+{% endif %}{% if t.healthofnature.extra %}              <p class="v-quiet">{{ t.healthofnature.extra | escape }}</p>
 {% endif %}{% if t.healthofnature.status %}              <p class="v-status"><span class="v-badge">{{ t.healthofnature.status_label | escape }}</span> {{ t.healthofnature.status | escape }}</p>
 {% endif %}              <a class="v-link ul" href="{{ t.healthofnature.link_url | escape }}" rel="noopener">{{ t.healthofnature.link_tekst | escape }} <span aria-hidden="true">↗</span></a>
             </div>

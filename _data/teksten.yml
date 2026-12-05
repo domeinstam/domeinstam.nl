@@ -39,7 +39,7 @@ intro:
   kicker: Meedenken. Verbeteren. Realiseren.
   naam: Rens Stam
   ondertitel: Ondernemend. Analytisch. Praktisch.
-  tekst: Ondernemen leerde ik op de winkelvloer van mijn eigen drogisterij. Daarna bouwde ik aan webshops, merken en digitale toepassingen, met gezondheid als rode draad. Mijn ervaring ligt in organisatieverbetering, bedrijfsvoering, commercie en IT. Ik doorgrond graag een probleem, breng structuur aan en verbeter hoe het werk loopt, en steek daarbij zelf de handen uit de mouwen.
+  tekst: "Ondernemen begon voor mij op de winkelvloer van een eigen drogisterij. Daarna volgden webshops, merken en digitale toepassingen. Die praktijkervaring komt nu samen in het meedenken met ondernemers over bedrijfsvoering, e-commerce en slimmer werken. Eerst begrijpen wat er speelt, dan verbeteren en waar nodig zelf meehelpen om het voor elkaar te krijgen."
   beschikbaar: ''
   knop_kennismaken: Kennismaken
   knop_helpen: Waarmee ik help
@@ -47,47 +47,44 @@ helpen:
   titel: Waarmee ik kan helpen
   ondertitel: Van inzicht naar praktische verbetering.
   blokken:
-    - titel: Het loopt organisatorisch vast
-      tekst: Processen in kaart brengen, werk opnieuw inrichten en verbeteringen ook echt doorvoeren. In een vaste rol of als tijdelijke versterking.
+    - titel: Meer overzicht in je bedrijf
+      tekst: "Waar loopt het vast? Samen de werkwijze doorlichten, knelpunten zichtbaar maken en verbeteringen in gang zetten. Niet alleen op papier, maar ook in de praktijk."
       link_naar_contact: ''
     - titel: Je zoekt een sparringpartner
-      tekst: Een onafhankelijke, kritische blik op ideeën, strategie en belangrijke beslissingen, met oog voor wat haalbaar is.
+      tekst: "Een onafhankelijke blik bij keuzes, plannen of twijfels. Kritisch waar nodig, betrokken en met oog voor wat in de dagelijkse praktijk uitvoerbaar is."
       link_naar_contact: ''
-    - titel: Tijdelijk extra capaciteit
-      tekst: Een project oppakken, structuur aanbrengen en meewerken tot het loopt.
+    - titel: Van idee naar uitvoering
+      tekst: "Een verbeteridee concreet maken, de eerste stappen organiseren en waar nodig zelf meewerken totdat het werkt."
       link_naar_contact: ''
     - titel: Slimmer werken
-      tekst: Onderzoeken wat software, automatisering en AI concreet opleveren, en het daarna ook inrichten.
+      tekst: "Kijken welke processen eenvoudiger kunnen en welke software, automatisering of AI echt helpt. Praktisch en zonder onnodige complexiteit."
       link_naar_contact: ''
     - titel: Commerciële ontwikkeling
-      tekst: Meedenken en meewerken aan e-commerce, verkoop, producten, merken en distributie.
+      tekst: "Meedenken over online verkoop, assortiment, producten en commerciële kansen. Met ervaring in zowel de winkel als de webshop."
       link_naar_contact: ''
-    - titel: Iets anders?
-      tekst: Staat jouw vraagstuk er niet tussen?
-      link_naar_contact: Vertel het me gerust.
+    - titel: Een ander vraagstuk?
+      tekst: "Niet elk ondernemersvraagstuk past in een hokje."
+      link_naar_contact: "Leg het gerust voor; dan kijken we of ik iets kan betekenen."
 verhaal:
   titel: Mijn verhaal
   ondertitel: Van de winkelvloer naar webshops, merken en digitale toepassingen.
-  inleiding: Mijn ondernemersloopbaan begon met een eigen drogisterij, die ik vanaf mijn 24e jarenlang heb gerund. Vanuit de fysieke detailhandel ontwikkelde ik mij verder in e-commerce, merkontwikkeling en digitale innovatie.
+  inleiding: "Het begon met een eigen drogisterij in Epe. Vanuit de winkelpraktijk volgden online handel, merkontwikkeling en later digitale toepassingen. De rode draad: ondernemerschap van dichtbij meemaken, begrijpen hoe een bedrijf werkt en blijven zoeken naar wat beter kan."
   hoofdstukken:
     - titel: De winkel
-      tekst: 'Als gecertificeerd drogist met een eigen fysieke drogisterij legde ik de basis: kennis van de gezondheidsbranche en ondernemen in de praktijk.'
+      tekst: 'Als gediplomeerd drogist met een eigen fysieke drogisterij legde ik de basis: kennis van de gezondheidsbranche en ondernemen in de praktijk.'
     - titel: De webshop
-      tekst: 'Met Adviesdrogisterij.nl ging ik in 2013 online, tot ik de webshop in 2026 overdroeg. Ik was betrokken bij vrijwel alles, van commercie en inkoop tot logistiek, personeel en financiën. Gaandeweg verschoof mijn rol van uitvoeren naar organiseren en verbeteren: processen inrichten, structuur aanbrengen en de bedrijfsvoering beter laten lopen.'
+      tekst: "Na de eerste online drogisterijactiviteiten vanaf 2009 werd Adviesdrogisterij.nl verder opgebouwd. Het werk omvatte vrijwel de hele bedrijfsvoering: commercie, inkoop, logistiek, personeel, financiën en automatisering. Gaandeweg kwam de nadruk steeds meer te liggen op organiseren, vereenvoudigen en verbeteren. De webshop werd in november 2026 overgedragen."
     - titel: De merken
-      tekst: Met PhytoForsan en Health of Nature kwamen product- en merkontwikkeling, positionering, handel en distributie erbij.
+      tekst: "Met PhytoForsan en Health of Nature groeide ook de ervaring in product- en merkontwikkeling, positionering, handel en distributie. PhytoForsan is inmiddels overgedragen; Health of Nature blijft een eigen activiteit."
     - titel: Digitale innovatie
-      tekst: 'Een brede, praktische IT-achtergrond bracht me bij automatisering en AI. Nu bouw ik toepassingen: voor het bedrijf, zoals Antwoorden Adviesdrogisterij.nl, en vanuit eigen interesse, zoals Luritma en Restavia.'
+      tekst: "Belangstelling voor technologie leidde tot praktische toepassingen rond automatisering en AI. Daaronder een hulpmiddel voor klantcommunicatie bij Adviesdrogisterij.nl en eigen projecten zoals Restavia, Luritma en Only Sun."
   verbindt_titel: Wat alles verbindt
   verbindt_alineas:
-    - 'Mijn achtergrond is breed: ondernemen in detailhandel en e-commerce, een juridische opleiding en een praktische IT-achtergrond. Wat die kanten verbindt, is nieuwsgierigheid.'
-    - Een vraagstuk laat me niet snel los. Ik wil begrijpen hoe iets in elkaar zit, waarom het vastloopt en wat er beter kan. Dat geldt voor een bedrijfsproces net zo goed als voor een nieuw onderwerp waar ik me in vastbijt.
-    - Technologie spreekt me aan omdat je er ideeën snel mee kunt toetsen en omzetten in iets wat werkt. Ik ben geen traditionele programmeur, maar een IT-generalist die systemen begrijpt en technologie praktisch toepast. Mijn juridische opleiding zorgt dat ik ook let op afspraken, verantwoordelijkheden en risico's.
-    - Zo komen zakelijk inzicht, organisatie, juridische zorgvuldigheid en technologie samen, met gezondheid als persoonlijke drijfveer.
+    - "Nieuwsgierigheid en een praktische instelling verbinden de verschillende activiteiten. Een probleem eerst begrijpen, dan structuur aanbrengen en aan een werkbare oplossing bouwen. Daarbij komen ondernemerschap, kennis van de gezondheidsbranche, gevoel voor processen en belangstelling voor technologie samen. De juridische opleidingsachtergrond helpt ook om oog te houden voor afspraken en risico's."
   verbindt_slogan: Meedenken. Verbeteren. Realiseren.
   disciplines:
     - titel: Gezondheid
-      tekst: Twintig jaar in de branche, gecertificeerd drogist.
+      tekst: Twintig jaar in de branche, gediplomeerd drogist.
     - titel: Ondernemerschap
       tekst: Commercie, inkoop, verkoop en leveranciers, met oog voor haalbaarheid.
     - titel: Organisatieverbetering
@@ -95,19 +92,16 @@ verhaal:
     - titel: Juridische blik
       tekst: Oog voor regelgeving, verantwoordelijkheden, afspraken en risico's.
     - titel: IT & AI
-      tekst: 'Een veelzijdige IT-generalist: systemen, automatisering en AI.'
+      tekst: Systemen, automatisering en AI, praktisch toegepast.
     - titel: Hands-on
       tekst: Van eerste idee tot werkende toepassing.
 gezondheid:
   titel: Gezondheid als rode draad
   alineas:
-    - Gezondheid loopt als een rode draad door mijn leven en loopbaan. Twintig jaar in de gezondheidsbranche, waarvan vele jaren in de drogisterij, gaven me een brede basis in zelfzorg, gezondheidsproducten en voedingssupplementen.
-    - 'Mijn belangstelling reikt verder dan het vak. Ook in mijn eigen tijd verdiep ik me in voeding, leefstijl en preventie, natuurgeneeswijzen, beweging, ademhaling en herstel. Vooral de samenhang boeit me: hoe het lichaam werkt en hoe die onderdelen op elkaar inwerken.'
-    - Die nieuwsgierigheid zit ook in mijn digitale projecten. Met Luritma en Restavia onderzoek ik hoe technologie bewegen, herstel en ontspanning praktisch en toegankelijk kan maken. Het zijn eigen projecten in ontwikkeling, geen medische toepassingen.
+    - "Gezondheid is al jaren een terugkerend thema, professioneel en persoonlijk. Als gediplomeerd drogist deed ik veel ervaring op met zelfzorg en gezondheidsproducten. Daarnaast blijven voeding, beweging, ademhaling en herstel onderwerpen die mijn belangstelling hebben. Die nieuwsgierigheid komt ook terug in Restavia en Luritma: zelfstandige projecten in ontwikkeling, niet bedoeld als medische toepassingen."
   onderwerpen:
     - Voeding
     - Leefstijl & preventie
-    - Natuurgeneeswijzen
     - Beweging
     - Ademhaling & ontspanning
     - Herstel
@@ -118,10 +112,10 @@ projecten:
   kop_merken: Ondernemingen & merken
   kop_apps: Digitale toepassingen
 adviesdrogisterij:
-  labels: E-commerce · Ondernemerschap · Gezondheid · 2014–2026
+  labels: E-commerce · Ondernemerschap · Gezondheid · tot 2026
   naam: Adviesdrogisterij.nl
   kern: Ervaring met het ontwikkelen en exploiteren van een online handelsbedrijf.
-  tekst: 'Een e-commerceonderneming in gezondheidsproducten en zelfzorgmiddelen die ik van 2014 tot 2026 heb geleid en ontwikkeld: van commerciële strategie en bedrijfsvoering tot organisatieverbetering, logistiek en digitalisering.'
+  tekst: "Opgebouwde en in november 2026 overgedragen webshop in gezondheidsproducten en zelfzorgmiddelen. Ervaring met commerciële strategie, inkoop, logistiek, personeel, organisatieverbetering en digitalisering."
   onderwerpen:
     - Commercie & online marketing
     - E-commerce
@@ -140,7 +134,7 @@ phytoforsan:
   labels: Merkontwikkeling · Gezondheid · Productontwikkeling · tot 2026
   naam: PhytoForsan
   kern: Ervaring met het ontwikkelen en positioneren van eigen gezondheidsproducten.
-  tekst: Een merk binnen de gezondheidsbranche dat ik heb ontwikkeld, met ervaring in productontwikkeling, positionering en commerciële exploitatie. Het laat mijn belangstelling zien voor het ontwikkelen van producten en merken, van het eerste concept tot de praktische uitvoering.
+  tekst: "Eigen merk dat is ontwikkeld en commercieel geëxploiteerd binnen de gezondheidsbranche. Ervaring met productontwikkeling, positionering en marktintroductie. In november 2026 samen met Adviesdrogisterij.nl overgedragen."
   onderwerpen:
     - Productontwikkeling
     - Merkpositionering
@@ -155,7 +149,7 @@ healthofnature:
   labels: Gezondheid · Import & distributie · Merkontwikkeling
   naam: Health of Nature
   kern: Actief in de handel, distributie en commerciële ontwikkeling van natuurlijke gezondheidsproducten.
-  tekst: Health of Nature is een merk binnen de markt voor natuurlijke gezondheidsproducten, waarmee ik mij nog steeds bezighoud. Met onder andere Natural Green Chlorella en Natural Blue Spirulina richt het merk zich op de distributie en commerciële ontwikkeling van voedingssupplementen.
+  tekst: "Health of Nature is een huidige activiteit op het gebied van natuurlijke gezondheidsproducten. De nadruk ligt op inkoop, leveranciersrelaties, handel, distributie en merkontwikkeling, onder andere rond Natural Green Chlorella en Natural Blue Spirulina."
   onderwerpen:
     - Inkoop & leveranciers
     - Groothandel
@@ -171,7 +165,7 @@ luritma:
   status: In ontwikkeling
   naam: Luritma
   slogan: Move. Recover. Grow.
-  tekst: Een persoonlijke trainingsapp voor hardlopen, kracht, mobiliteit en herstel. Ontstaan uit mijn eigen belangstelling voor bewegen en herstel.
+  tekst: Persoonlijke toepassing voor beweging en herstel.
   knop: Open Luritma
   meer: Ontdek Luritma
 restavia:
@@ -179,7 +173,7 @@ restavia:
   status: In ontwikkeling
   naam: Restavia
   slogan: Breathe. Feel. Flow.
-  tekst: Een digitale toepassing gericht op ademhaling, humming en ontspanning. Voortgekomen uit mijn interesse in ademhaling en rust.
+  tekst: Persoonlijke toepassing voor ademhaling en ontspanning.
   knop: Open Restavia
   meer: Ontdek Restavia
 antwoorden:
@@ -188,7 +182,7 @@ antwoorden:
   slogan: Gezondheid · Ondernemerschap · AI · Digitale innovatie
   alineas:
     - Een digitale toepassing ter ondersteuning van de klantcommunicatie binnen Adviesdrogisterij.nl. Ontwikkeld vanuit jarenlange praktijkervaring in de drogisterij- en gezondheidsbranche, gecombineerd met kennis van bedrijfsvoering, klantcommunicatie en digitale technologie.
-    - Het project laat zien hoe ik branchekennis, zakelijke inzichten en zorgvuldigheid combineer bij het ontwikkelen van praktische AI-oplossingen.
+    - "Een praktijkvoorbeeld van hoe branchekennis en AI kunnen samenkomen in een werkproces: een conceptantwoord wordt opgesteld en vervolgens door een medewerker gecontroleerd."
   slot: Niet openbaar toegankelijk
   knop: Naar het inlogscherm
   kleine_lettertjes: Een hulpmiddel voor medewerkers; het geeft zelf geen medisch of juridisch advies. Ontwikkeld voor gebruik binnen Adviesdrogisterij.nl.
@@ -207,9 +201,7 @@ onlysun:
   naam: Only Sun
   slogan: Laden op de zon.
   alineas:
-    - "Mijn auto laadt zoveel mogelijk met stroom afkomstig van de zonnepanelen. Only Sun kijkt hoeveel zonne-energie er over is en laat de laadpaal precies dat gebruiken: schijnt de zon volop, dan laadt hij sneller; schuift er een wolk voor, dan laadt hij rustiger."
-    - "Een natuurlijke aanpak: meebewegen met de zon, in plaats van er tegenin. Het draait semi-lokaal: de regeling zelf draait thuis op een eigen server, de app op mijn telefoon en de nachtreserve draaien in de cloud."
-    - "In de winter levert de zon weinig op. Dan laadt Only Sun de auto slim in het dal: 's nachts, in het weekend en op feestdagen, als het daltarief geldt. Ik stel in tot hoeveel procent de accu moet laden, en Only Sun plant het laden zo dat dit op tijd klaar is."
+    - "Eigen toepassing die het laden van een elektrische auto afstemt op beschikbare zonnestroom en ingestelde laaddoelen. Ontwikkeld vanuit interesse in energie, automatisering en praktische oplossingen."
   slot: Semi-lokaal · niet openbaar
   bijgewerkt: Geactualiseerd in december 2026.
   stappen:
@@ -222,9 +214,9 @@ onlysun:
     - titel: Nacht
       tekst: Wat de zon niet haalt, laadt 's nachts bij in het daltarief.
 contact:
-  titel: Kennismaken?
-  titel_accent: Functie, Project of Samenwerking.
-  tekst: 'Ik sta open voor een interessante volgende stap: een passende functie, een project of een samenwerking waarin ik mijn ervaring, analytisch vermogen en praktische instelling kan inzetten. Stuur gerust een bericht of e-mail, dan maken we vrijblijvend kennis.'
+  titel: Een vraagstuk of idee bespreken?
+  titel_accent: ''
+  tekst: "Zoek je een onafhankelijke blik op je bedrijf of wil je iets concreet verbeteren? Voor passende, afgebakende advies- en verbeteropdrachten is er ruimte. Een bericht is genoeg om te verkennen of de vraag en de samenwerking passen."
   knop_whatsapp: Stuur een WhatsApp
   knop_email: Stuur een e-mail
   email_onderwerp: Kennismaking

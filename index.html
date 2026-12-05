@@ -597,8 +597,8 @@ footer p{margin:0}
 {% endfor %}          <div>
             <span class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>{{ t.antwoorden.slot | escape }}</span>
           </div>
-          <p class="fine">{{ t.antwoorden.kleine_lettertjes | escape }}</p>
-        </div>
+{% if t.antwoorden.kleine_lettertjes and t.antwoorden.kleine_lettertjes != "" %}          <p class="fine">{{ t.antwoorden.kleine_lettertjes | escape }}</p>
+{% endif %}        </div>
         <ol class="flow" aria-label="Zo werkt het hulpmiddel">
 {% for s in t.antwoorden.stappen %}          <li><div><b>{{ s.titel | escape }}</b><span>{{ s.tekst | escape }}</span></div></li>
 {% endfor %}        </ol>

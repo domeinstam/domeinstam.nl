@@ -1,35 +1,17 @@
 status:
   open_voor_mogelijkheden: true
-  functie: E-commerce en Content Specialist
+  functie: ''
   werkgever: ''
   werkgever_url: ''
 loondienst:
-  deel_beschrijving: 'Een brede blik en een praktische aanpak: ondernemerschap, organisatie, IT en gezondheid.'
-  knop_helpen: Expertise
-  knop_kennismaken: Contact
-  helpen_titel: Expertise en werkwijze
-  helpen_ondertitel: Van inzicht naar praktische verbetering.
-  helpen_blokken:
-    - titel: Organisatie en processen
-      tekst: Ik breng processen in kaart, richt werk opnieuw in en zorg dat verbeteringen ook echt landen.
-      link_naar_contact: ''
-    - titel: Kritisch meedenken
-      tekst: Ik kijk onafhankelijk naar ideeën, strategie en beslissingen, met oog voor wat haalbaar is.
-      link_naar_contact: ''
-    - titel: Structuur en uitvoering
-      tekst: Ik breng structuur aan in projecten en werk zelf mee tot het loopt.
-      link_naar_contact: ''
-    - titel: Slimmer werken
-      tekst: Ik onderzoek wat software, automatisering en AI concreet opleveren en richt het daarna ook in.
-      link_naar_contact: ''
-    - titel: Commerciële ontwikkeling
-      tekst: Ervaring met e-commerce, verkoop, producten, merken en distributie, van strategie tot uitvoering.
-      link_naar_contact: ''
-    - titel: Even sparren?
-      tekst: Ervaringen uitwisselen over een vraagstuk kan altijd.
-      link_naar_contact: Stuur gerust een bericht.
-  contact_titel_accent: Vraag, idee of gewoon contact.
-  contact_tekst: Wil je sparren over een vraagstuk, ervaringen uitwisselen of gewoon kennismaken? Stuur gerust een bericht of e-mail, ik reageer graag.
+  deel_beschrijving: ''
+  knop_helpen: ''
+  knop_kennismaken: ''
+  helpen_titel: ''
+  helpen_ondertitel: ''
+  helpen_blokken: []
+  contact_titel_accent: ''
+  contact_tekst: ''
 pagina:
   titel: Rens Stam · Ondernemend, analytisch, praktisch
   beschrijving: 'Rens Stam: ondernemend, analytisch en praktisch. Ervaring in organisatieverbetering, bedrijfsvoering, commercie, IT, AI en de gezondheidsbranche.'

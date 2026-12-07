@@ -79,6 +79,7 @@ collections:
               - { label: "Beschikbaarheid (leeg = niet tonen)", name: beschikbaar, widget: string, required: false }
               - { label: Knop Kennismaken, name: knop_kennismaken, widget: string }
               - { label: Knop Waarmee ik help, name: knop_helpen, widget: string }
+              - { label: "Portretfoto (liefst vierkant, gezicht in het midden; leeg = huidige foto)", name: foto, widget: image, required: false, choose_url: false, media_libraries: { default: { config: { slugify_filename: true, transformations: { raster_image: { format: webp, quality: 85, width: 1000, height: 1000 } } } } } }
 
           - label: 01 Waarmee ik kan helpen
             name: helpen

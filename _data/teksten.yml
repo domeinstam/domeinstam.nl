@@ -26,6 +26,8 @@ intro:
   knop_kennismaken: Kennismaken
   knop_helpen: Waarmee ik help
   foto: /img/profielfoto-zm.webp
+  foto_y: 15
+  foto_x: 50
 helpen:
   titel: Waarmee ik kan helpen
   ondertitel: Van inzicht naar praktische verbetering.

@@ -1,0 +1,4 @@
+---
+layout: null
+---
+{% assign t = site.data.teksten %}{% if t.intro.foto and t.intro.foto != "" %}{% assign foto = t.intro.foto %}{% else %}{% assign foto = "/img/rens.jpg" %}{% endif %}{"foto": {{ "https://domeinstam.nl" | append: foto | jsonify }}, "x": {{ t.intro.foto_x | default: 50 | jsonify }}, "y": {{ t.intro.foto_y | default: 15 | jsonify }}}

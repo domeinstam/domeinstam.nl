@@ -16,7 +16,7 @@ collections:
   - name: teksten
     label: Teksten
     editor:
-      preview: false
+      preview: true
     files:
       - name: site
         label: Teksten van domeinstam.nl
@@ -79,7 +79,9 @@ collections:
               - { label: "Beschikbaarheid (leeg = niet tonen)", name: beschikbaar, widget: string, required: false }
               - { label: Knop Kennismaken, name: knop_kennismaken, widget: string }
               - { label: Knop Waarmee ik help, name: knop_helpen, widget: string }
-              - { label: "Portretfoto (liefst vierkant, gezicht in het midden; leeg = huidige foto)", name: foto, widget: image, required: false, choose_url: false, media_libraries: { default: { config: { slugify_filename: true, transformations: { raster_image: { format: webp, quality: 85, width: 1000, height: 1000 } } } } } }
+              - { label: "Portretfoto (ook gebruikt op apps.domeinstam.nl; leeg = huidige foto)", name: foto, widget: image, required: false, choose_url: false, media_libraries: { default: { config: { slugify_filename: true, transformations: { raster_image: { format: webp, quality: 85, width: 1000, height: 1000 } } } } } }
+              - { label: "Foto verschuiven omhoog/omlaag (0 = bovenkant foto, 100 = onderkant; zie voorbeeld rechts)", name: foto_y, widget: number, value_type: int, min: 0, max: 100, step: 5, default: 15, required: false }
+              - { label: "Foto verschuiven links/rechts (0 = links, 50 = midden, 100 = rechts)", name: foto_x, widget: number, value_type: int, min: 0, max: 100, step: 5, default: 50, required: false }
 
           - label: 01 Waarmee ik kan helpen
             name: helpen

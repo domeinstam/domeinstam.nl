@@ -256,7 +256,7 @@ collections:
                 field: { label: Alinea, name: alinea, widget: text }
               - { label: Tekst bij het slotje, name: slot, widget: string }
               - { label: Knoptekst, name: knop, widget: string }
-              - { label: Kleine lettertjes, name: kleine_lettertjes, widget: text }
+              - { label: "Kleine lettertjes (leeg = niet tonen)", name: kleine_lettertjes, widget: text, required: false }
               - label: Stappen
                 name: stappen
                 widget: list

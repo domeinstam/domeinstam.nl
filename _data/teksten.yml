@@ -21,7 +21,7 @@ intro:
   kicker: Meedenken. Verbeteren. Realiseren.
   naam: Rens Stam
   ondertitel: Ondernemend. Analytisch. Praktisch.
-  tekst: Ondernemen leerde ik op de winkelvloer van mijn eigen drogisterij. Daarna volgden webshops, merken en digitale toepassingen. Die praktijkervaring vormt nu de basis voor praktisch advies en ondersteuning bij vraagstukken rond bedrijfsvoering, e-commerce en slimmer werken. Eerst begrijpen wat er speelt, dan verbeteren en waar nodig zelf de handen uit de mouwen steken.
+  tekst: Ondernemen leerde ik op de winkelvloer van mijn eigen drogisterij. Daarna volgden webshops, merken en digitale toepassingen. Die praktijkervaring vormt nu de basis voor praktisch advies en uitvoering bij vraagstukken rond bedrijfsvoering, e-commerce en slimmer werken. Eerst begrijpen wat er speelt, dan verbeteren en waar nodig zelf de handen uit de mouwen steken.
   beschikbaar: ''
   knop_kennismaken: Kennismaken
   knop_helpen: Waarmee ik help
@@ -53,12 +53,12 @@ helpen:
 verhaal:
   titel: Mijn verhaal
   ondertitel: Van de winkelvloer naar webshops, merken en digitale toepassingen.
-  inleiding: 'Het begon met een eigen drogisterij in Epe. Vanuit de winkelpraktijk volgden online handel, merkontwikkeling en later digitale toepassingen. Van de dagelijkse praktijk tot de grotere lijnen: begrijpen hoe een onderneming werkt, kansen voor verbetering herkennen en die ook daadwerkelijk helpen realiseren.'
+  inleiding: 'Het begon met een eigen drogisterij in Epe. Vanuit de winkelpraktijk volgden online handel, merkontwikkeling en later digitale toepassingen. Van de dagelijkse praktijk tot de grotere lijnen: begrijpen hoe een onderneming werkt, kansen voor verbetering herkennen en die ook daadwerkelijk realiseren.'
   hoofdstukken:
     - titel: De winkel
       tekst: 'Als gediplomeerd drogist met een eigen fysieke drogisterij legde ik de basis: kennis van de gezondheidsbranche en ondernemen in de praktijk.'
     - titel: De webshop
-      tekst: 'Na de eerste online drogisterijactiviteiten vanaf 2009 werd Adviesdrogisterij.nl verder opgebouwd. Het werk omvatte vrijwel de hele bedrijfsvoering: commercie, inkoop, logistiek, personeel, financiën en automatisering. Gaandeweg kwam de nadruk steeds meer te liggen op organiseren, vereenvoudigen en verbeteren. De webshop werd in november 2026 overgedragen.'
+      tekst: 'Na de eerste online drogisterijactiviteiten vanaf 2009 bouwde ik Adviesdrogisterij.nl verder op. Het werk omvatte vrijwel de hele bedrijfsvoering: commercie, inkoop, logistiek, personeel, financiën en automatisering. Gaandeweg kwam de nadruk steeds meer te liggen op organiseren, vereenvoudigen en verbeteren. De webshop werd in november 2026 overgedragen.'
     - titel: De merken
       tekst: Met PhytoForsan en Health of Nature groeide ook de ervaring in product- en merkontwikkeling, positionering, handel en distributie. PhytoForsan is inmiddels overgedragen; Health of Nature blijft een eigen activiteit.
     - titel: Digitale innovatie
@@ -167,7 +167,7 @@ antwoorden:
   naam: Antwoorden Adviesdrogisterij.nl
   slogan: Gezondheid · Ondernemerschap · AI · Digitale innovatie
   alineas:
-    - Een digitale toepassing ter ondersteuning van de klantcommunicatie binnen Adviesdrogisterij.nl. Ontwikkeld vanuit jarenlange praktijkervaring in de drogisterij- en gezondheidsbranche, gecombineerd met kennis van bedrijfsvoering, klantcommunicatie en digitale technologie.
+    - Een digitale toepassing die conceptantwoorden opstelt voor de klantcommunicatie van Adviesdrogisterij.nl. Ontwikkeld vanuit jarenlange praktijkervaring in de drogisterij- en gezondheidsbranche, gecombineerd met kennis van bedrijfsvoering, klantcommunicatie en digitale technologie.
     - 'Een praktijkvoorbeeld van hoe branchekennis en AI kunnen samenkomen in een werkproces: een conceptantwoord wordt opgesteld en vervolgens door een medewerker gecontroleerd.'
   slot: Niet openbaar toegankelijk
   knop: Naar het inlogscherm
@@ -214,6 +214,8 @@ contact:
   email: rens@domeinstam.nl
   linkedin: https://www.linkedin.com/in/rens-stam/
   linkedin_tekst: Bekijk mijn profiel
+  instagram: https://www.instagram.com/stam.rens/
+  instagram_tekst: '@stam.rens'
 voettekst:
   naam: © 2026 Rens Stam - Domein Stam
   kvk: '92370802'

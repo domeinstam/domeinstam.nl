@@ -311,6 +311,8 @@ collections:
               - { label: E-mailadres, name: email, widget: string }
               - { label: "LinkedIn-adres (leeg = niet tonen)", name: linkedin, widget: string, required: false, pattern: ['^$|^https://(www\.)?linkedin\.com/', 'Begint met https://www.linkedin.com/'] }
               - { label: Tekst bij LinkedIn, name: linkedin_tekst, widget: string, required: false }
+              - { label: "Instagram-adres (leeg = niet tonen)", name: instagram, widget: string, required: false, pattern: ['^$|^https://(www\.)?instagram\.com/', 'Begint met https://www.instagram.com/'] }
+              - { label: Tekst bij Instagram, name: instagram_tekst, widget: string, required: false }
 
           - label: Voettekst
             name: voettekst

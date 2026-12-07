@@ -453,7 +453,7 @@ footer p{margin:0}
         <p>{{ s_helpen_ondertitel | escape }}</p>
       </div>
       <ul class="help">
-{% for b in s_blokken %}        <li class="reveal"><h3>{{ b.titel | escape }}</h3><p>{{ b.tekst | escape }}{% if b.link_naar_contact %} <a class="ul" href="#contact">{{ b.link_naar_contact | escape }}</a>{% endif %}</p></li>
+{% for b in s_blokken %}        <li class="reveal"><h3>{{ b.titel | escape }}</h3><p>{{ b.tekst | escape }}{% if b.link_naar_contact and b.link_naar_contact != "" %} <a class="ul" href="#contact">{{ b.link_naar_contact | escape }}</a>{% endif %}</p></li>
 {% endfor %}      </ul>
     </div>
   </section>

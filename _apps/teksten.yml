@@ -1,0 +1,78 @@
+# Teksten van apps.domeinstam.nl. Te bewerken via domeinstam.nl/admin (Teksten van apps.domeinstam.nl).
+# Wordt na opslaan automatisch overgezet naar de apps-site (zie .github/workflows/apps-teksten.yml).
+pagina:
+  titel: Apps · Rens Stam
+  beschrijving: "De apps waar Rens Stam (Domein Stam) aan werkt: Luritma, Restavia, Only Sun en topografiespellen om mee te oefenen."
+  deel_titel: Apps · Rens Stam
+  deel_beschrijving: De apps waar ik aan werk. Meer over mij op domeinstam.nl.
+intro:
+  kicker: Domein Stam · Apps
+  titel: Apps
+  ondertitel: Waar ik nu aan werk.
+  tekst: "Hier vind je apps en digitale hulpmiddelen die ik zelf ontwikkel. Ik vertaal ideeën naar praktische toepassingen, met aandacht voor inhoud, structuur en gebruiksgemak. Sommige zijn al te gebruiken; andere zijn nog in ontwikkeling."
+  knop_apps: Bekijk de apps
+  knop_over_mij: Over mij
+apps:
+  titel: Apps waar ik aan werk
+  ondertitel: Van eerste idee tot werkende toepassing.
+luritma:
+  label: Gezondheid & beweging
+  status: In ontwikkeling
+  naam: Luritma
+  slogan: Move. Recover. Grow.
+  tekst: Een persoonlijke trainingsapp voor hardlopen, kracht, mobiliteit en herstel. Ontstaan uit mijn eigen belangstelling voor bewegen en herstel.
+  knop: Open Luritma
+  meer: Ontdek Luritma
+restavia:
+  label: Ontspanning
+  status: In ontwikkeling
+  naam: Restavia
+  slogan: Breathe. Feel. Flow.
+  tekst: Een digitale toepassing gericht op ademhaling, humming en ontspanning. Voortgekomen uit mijn interesse in ademhaling en rust.
+  knop: Open Restavia
+  meer: Ontdek Restavia
+onlysun:
+  label: Zonne-energie
+  status: Eigen gebruik
+  naam: Only Sun
+  slogan: Laden op de zon.
+  alineas:
+    - "Mijn auto laadt zoveel mogelijk met stroom afkomstig van de zonnepanelen. Only Sun kijkt hoeveel zonne-energie er over is en laat de laadpaal precies dat gebruiken: schijnt de zon volop, dan laadt hij sneller; schuift er een wolk voor, dan laadt hij rustiger."
+    - "Een natuurlijke aanpak: meebewegen met de zon, in plaats van er tegenin. Het draait semi-lokaal: de regeling zelf draait thuis op een eigen server, de app op mijn telefoon en de nachtreserve draaien in de cloud."
+    - "In de winter levert de zon weinig op. Dan laadt Only Sun de auto slim in het dal: 's nachts, in het weekend en op feestdagen, als het daltarief geldt. Ik stel in tot hoeveel procent de accu moet laden, en Only Sun plant het laden zo dat dit op tijd klaar is."
+  slot: Semi-lokaal · niet openbaar
+  bijgewerkt: Geactualiseerd in december 2026.
+  stappen:
+    - titel: Zon meten
+      tekst: Wat de panelen opwekken en het huis verbruikt.
+    - titel: Overschot berekenen
+      tekst: Hoeveel zonnestroom er nu over is en wat de zon nog levert.
+    - titel: Meebewegen
+      tekst: De laadpaal laadt mee met de zon.
+    - titel: Nacht
+      tekst: Wat de zon niet haalt, laadt 's nachts bij in het daltarief.
+spellen:
+  label: Educatief
+  status: Online
+  naam: Topografie oefenen
+  slogan: Leren met de kaart.
+  tekst: Drie oefenspellen voor topografie. Kies een spel, vul je naam in en oefen door te klikken of te typen op de kaart.
+  knop: Naar de spellen
+  spellen:
+    - naam: Landen in en rondom Azië
+      tekst: De landen van Azië, per regio.
+      afbeelding: spel-azie.jpg
+    - naam: Nederlandse waterwerken
+      tekst: Zuiderzeewerken, Deltawerken, rivieren en landschappen.
+      afbeelding: spel-water.jpg
+    - naam: VS staten oefenen
+      tekst: De 48 staten, in sets van 10.
+      afbeelding: spel-vs.jpg
+meer:
+  titel: Meer over mij?
+  titel_accent: Kijk op domeinstam.nl
+  tekst: Daar lees je mijn verhaal, waarmee ik help en hoe je contact met me opneemt.
+  knop: Naar domeinstam.nl
+voettekst:
+  naam: © 2026 Rens Stam · Domein Stam
+  slogan: Meedenken. Verbeteren. Realiseren.

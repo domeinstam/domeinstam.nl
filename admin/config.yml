@@ -323,3 +323,131 @@ collections:
               - { label: KvK-nummer, name: kvk, widget: string }
               - { label: Btw-id, name: btw, widget: string }
               - { label: Slotregel, name: slogan, widget: string }
+
+  # Teksten van apps.domeinstam.nl: opgeslagen in _apps/teksten.yml en automatisch overgezet naar die site.
+  - name: apps
+    label: Teksten van apps.domeinstam.nl
+    editor:
+      preview: false
+    files:
+      - name: apps_site
+        label: Teksten van apps.domeinstam.nl
+        file: _apps/teksten.yml
+        fields:
+          - label: Pagina (titel in het tabblad en bij delen)
+            name: pagina
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Titel in het tabblad, name: titel, widget: string }
+              - { label: Omschrijving voor zoekmachines, name: beschrijving, widget: text }
+              - { label: "Titel bij delen (LinkedIn, WhatsApp)", name: deel_titel, widget: string }
+              - { label: Omschrijving bij delen, name: deel_beschrijving, widget: text }
+
+          - label: Intro (bovenaan)
+            name: intro
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Regel boven de titel, name: kicker, widget: string }
+              - { label: Titel, name: titel, widget: string }
+              - { label: Ondertitel (schuin), name: ondertitel, widget: string }
+              - { label: Introductietekst, name: tekst, widget: text }
+              - { label: Knop naar de apps, name: knop_apps, widget: string }
+              - { label: Knop Over mij, name: knop_over_mij, widget: string }
+
+          - label: 01 Apps (kop)
+            name: apps
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Kop, name: titel, widget: string }
+              - { label: Regel naast de kop, name: ondertitel, widget: string }
+
+          - label: App – Luritma
+            name: luritma
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: Status, name: status, widget: string }
+              - { label: Naam, name: naam, widget: string }
+              - { label: Slogan, name: slogan, widget: string }
+              - { label: Tekst, name: tekst, widget: text }
+              - { label: Knoptekst, name: knop, widget: string }
+
+          - label: App – Restavia
+            name: restavia
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: Status, name: status, widget: string }
+              - { label: Naam, name: naam, widget: string }
+              - { label: Slogan, name: slogan, widget: string }
+              - { label: Tekst, name: tekst, widget: text }
+              - { label: Knoptekst, name: knop, widget: string }
+
+          - label: App – Only Sun
+            name: onlysun
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: Status, name: status, widget: string }
+              - { label: Naam, name: naam, widget: string }
+              - { label: Slogan, name: slogan, widget: string }
+              - label: Alinea's
+                name: alineas
+                widget: list
+                label_singular: alinea
+                field: { label: Alinea, name: alinea, widget: text }
+              - { label: Tekst bij het slotje, name: slot, widget: string }
+              - { label: Regel "geactualiseerd" (mag leeg), name: bijgewerkt, widget: string, required: false }
+              - label: Stappen
+                name: stappen
+                widget: list
+                label_singular: stap
+                summary: "{{fields.titel}}"
+                fields:
+                  - { label: Titel, name: titel, widget: string }
+                  - { label: Tekst, name: tekst, widget: string }
+
+          - label: Educatieve spellen
+            name: spellen
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: Status, name: status, widget: string }
+              - { label: Naam, name: naam, widget: string }
+              - { label: Slogan, name: slogan, widget: string }
+              - { label: Tekst, name: tekst, widget: text }
+              - { label: Knoptekst, name: knop, widget: string }
+              - label: Spellen
+                name: spellen
+                widget: list
+                label_singular: spel
+                summary: "{{fields.naam}}"
+                fields:
+                  - { label: Naam, name: naam, widget: string }
+                  - { label: Tekst, name: tekst, widget: string }
+                  - { label: "Afbeelding (bestandsnaam in img/)", name: afbeelding, widget: string }
+
+          - label: 02 Meer over mij
+            name: meer
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Kop, name: titel, widget: string }
+              - { label: "Kop (tweede deel, schuin)", name: titel_accent, widget: string }
+              - { label: Tekst, name: tekst, widget: text }
+              - { label: Knoptekst, name: knop, widget: string }
+
+          - label: Voettekst
+            name: voettekst
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Naam en jaar, name: naam, widget: string }
+              - { label: Slotregel, name: slogan, widget: string }

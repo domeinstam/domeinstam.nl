@@ -1,0 +1,37 @@
+{%- assign m = include.merk -%}
+<li class="reveal">
+  <article class="brand-card" aria-labelledby="h-{{ include.id }}">
+    <div class="b-visual ad-panel{{ include.paneel }}">
+      <figure class="browser">
+        <span class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+        <img src="{{ include.beeld }}" width="800" height="448" loading="lazy" decoding="async"
+          alt="{{ include.beeld_alt }}">
+      </figure>
+    </div>
+    <div class="b-body">
+      <img class="b-mark{{ include.logo_klasse }}" src="{{ include.logo }}"
+        width="{{ include.logo_b }}" height="{{ include.logo_h }}" loading="lazy" decoding="async"
+        alt="{{ include.logo_alt }}">
+      <p class="v-tags">{{ m.labels | escape }}</p>
+      <h3 id="h-{{ include.id }}" class="v-name">{{ m.naam | escape }}</h3>
+      <p class="b-lead">{{ m.kern | escape }}</p>
+      <p>{{ m.tekst | escape }}</p>
+      {%- if m.onderwerpen %}
+      <ul class="b-chips" aria-label="Betrokken bij">
+        {% for o in m.onderwerpen %}<li>{{ o | escape }}</li>{% endfor %}
+      </ul>
+      {%- endif %}
+      {%- if m.extra %}
+      <p class="v-quiet">{{ m.extra | escape }}</p>
+      {%- endif %}
+      {%- if m.status %}
+      <p class="v-status">
+        <span class="v-badge">{{ m.status_label | escape }}</span> {{ m.status | escape }}
+      </p>
+      {%- endif %}
+      <a class="v-link ul" href="{{ m.link_url | escape }}" rel="noopener">
+        {{- m.link_tekst | escape }} <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </article>
+</li>

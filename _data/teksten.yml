@@ -169,19 +169,19 @@ antwoorden:
   slogan: Gezondheid · Ondernemerschap · AI · Digitale innovatie
   alineas:
     - Een digitale toepassing die conceptantwoorden opstelt voor de klantcommunicatie van Adviesdrogisterij.nl. Ontwikkeld vanuit jarenlange praktijkervaring in de drogisterij- en gezondheidsbranche, gecombineerd met kennis van bedrijfsvoering, klantcommunicatie en digitale technologie.
-    - 'Een praktijkvoorbeeld van hoe branchekennis en AI kunnen samenkomen in een werkproces: een conceptantwoord wordt opgesteld en vervolgens door een medewerker gecontroleerd. Dat bespaarde dagelijks 1,5 tot 2 uur werk.'
-  slot: Niet openbaar toegankelijk
+    - 'Een praktijkvoorbeeld van hoe branchekennis en AI kunnen samenkomen in een werkproces: een conceptantwoord wordt opgesteld en vervolgens door een medewerker gecontroleerd. Dat bespaart dagelijks 1,5 tot 2 uur werk.'
+  slot: Alleen voor medewerkers
   knop: Naar het inlogscherm
   kleine_lettertjes: ''
   stappen:
     - titel: Klantvraag
-      tekst: De mail van de klant gaat de app in.
+      tekst: De app haalt de mail op en zoekt de bestelling erbij.
     - titel: Conceptantwoord
-      tekst: AI stelt een concept op met de eigen instructies en kennisbank.
+      tekst: AI schrijft een concept met eigen instructies, kennisbank en bestelgegevens.
     - titel: Controle
-      tekst: Het concept wordt nagelopen op de huisregels.
+      tekst: Automatische controle op huisregels, spoed en escalatie.
     - titel: Medewerker
-      tekst: Past het antwoord waar nodig aan en neemt het over.
+      tekst: Past aan waar nodig; het antwoord staat klaar als concept in de mailbox.
 onlysun:
   label: Zonne-energie
   status: Eigen gebruik

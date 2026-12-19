@@ -35,8 +35,8 @@ weekplanning:
   label: Planning
   status: Online
   naam: Weekplanning
-  slogan: Eén A4 per week.
-  tekst: Een compacte weekplanning op één A4, voor- en achterkant. Met automatische weeknummers en feestdagen, vaste weekpatronen en acties die meeschuiven. Gratis te gebruiken.
+  slogan: Voorkant je week, achterkant je to-do.
+  tekst: "Een slimme weekplanning op één A4. Weeknummers en feestdagen staan er al op en je vaste weekpatroon komt elke week vanzelf terug. Op de achterkant staan je to-do-lijsten: wat niet af is, schuift mee naar de volgende week, en een actie met @di staat vanzelf op dinsdag. Gratis te gebruiken."
   knop: Open Weekplanning
 onlysun:
   label: Zonne-energie

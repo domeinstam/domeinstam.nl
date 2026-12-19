@@ -2,7 +2,7 @@
 # Wordt na opslaan automatisch overgezet naar de apps-site (zie .github/workflows/apps-teksten.yml).
 pagina:
   titel: Apps · Rens Stam
-  beschrijving: "De apps waar Rens Stam (Domein Stam) aan werkt: Luritma, Restavia, Only Sun en topografiespellen om mee te oefenen."
+  beschrijving: "De apps waar Rens Stam (Domein Stam) aan werkt: Luritma, Restavia, Weekplanning, Only Sun en topografiespellen om mee te oefenen."
   deel_titel: Apps · Rens Stam
   deel_beschrijving: De apps waar ik aan werk. Meer over mij op domeinstam.nl.
 intro:
@@ -31,6 +31,13 @@ restavia:
   tekst: Een digitale toepassing gericht op ademhaling, humming en ontspanning. Voortgekomen uit mijn interesse in ademhaling en rust.
   knop: Open Restavia
   meer: Ontdek Restavia
+weekplanning:
+  label: Planning
+  status: Online
+  naam: Weekplanning
+  slogan: Eén A4 per week.
+  tekst: Een compacte weekplanning op één A4, voor- en achterkant. Met automatische weeknummers en feestdagen, vaste weekpatronen en acties die meeschuiven. Gratis te gebruiken.
+  knop: Open Weekplanning
 onlysun:
   label: Zonne-energie
   status: Eigen gebruik

@@ -776,6 +776,51 @@ a {
   margin-left: .5rem;
 }
 
+/* Weekplanning: de kleur van de app zelf, zoals op apps.domeinstam.nl */
+.biz.week {
+  background: #0B5D63;
+  color: #F1F7F7;
+}
+
+.biz.week:hover {
+  box-shadow: 0 24px 50px -28px rgba(11, 93, 99, .6);
+}
+
+.biz.week .tag {
+  background: rgba(255, 255, 255, .14);
+  color: #F1F7F7;
+}
+
+.biz.week .tag.status {
+  background: #F1F7F7;
+  color: #0B5D63;
+}
+
+.biz.week .slogan {
+  color: #A9DADA;
+}
+
+.biz.week .desc {
+  color: #D7EAEA;
+}
+
+.biz.week .cta {
+  background: #F1F7F7;
+  color: #0B4247;
+  margin: 1.5rem 0 0;
+}
+
+.sheet {
+  margin: 0;
+  align-self: center;
+}
+
+.sheet img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .biz .fine {
   font-size: .82rem;
   color: #A9A396;

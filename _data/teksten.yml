@@ -163,6 +163,16 @@ restavia:
   tekst: Een eigen toepassing voor ademhaling, humming en ontspanning. Ontstaan vanuit belangstelling voor ademhaling, rust en herstel.
   knop: Open Restavia
   meer: Ontdek Restavia
+weekplanning:
+  label: Planning
+  status: Online
+  naam: De magische weekplanning op één A4
+  slogan: Meer overzicht in je week, meer rust in je hoofd.
+  alineas:
+    - "Weekplanning is een digitale toepassing die afspraken, werkzaamheden en to-do's samenbrengt op één A4. De voorkant toont de weekplanning, de achterkant de takenlijst."
+    - Met koppelingen voor Google Agenda en Outlook, schoolvakanties, feestdagen en trainingen uit Luritma combineert de applicatie het gemak van digitaal plannen met de rust van papier.
+    - Ik ontwikkelde Weekplanning vanuit mijn eigen behoefte om overzicht te houden, zonder voortdurend alles in mijn hoofd te hoeven onthouden.
+  knop: Ontdek Weekplanning
 antwoorden:
   status: Zakelijk praktijkvoorbeeld
   naam: Antwoorden Adviesdrogisterij.nl

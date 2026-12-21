@@ -244,6 +244,22 @@ collections:
               - { label: Knoptekst, name: knop, widget: string }
               - { label: Knoptekst 'Ontdek' (naar de eigen pagina), name: meer, widget: string, required: false }
 
+          - label: App – Weekplanning
+            name: weekplanning
+            widget: object
+            collapsed: true
+            fields:
+              - { label: Label, name: label, widget: string }
+              - { label: Status, name: status, widget: string }
+              - { label: Naam, name: naam, widget: string }
+              - { label: Slogan, name: slogan, widget: string }
+              - label: Alinea's
+                name: alineas
+                widget: list
+                label_singular: alinea
+                field: { label: Alinea, name: alinea, widget: text }
+              - { label: Knoptekst, name: knop, widget: string }
+
           - label: Project – Antwoorden Adviesdrogisterij.nl
             name: antwoorden
             widget: object

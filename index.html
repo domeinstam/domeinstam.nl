@@ -99,7 +99,7 @@
 <link rel="icon" href="img/logo/icoon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="img/logo/icoon-180.png">
 <meta name="theme-color" content="#F4EFE5">
-<link rel="stylesheet" href="css/site.css?v=1">
+<link rel="stylesheet" href="css/site.css?v=2">
 </head>
 <body>
 <a class="skip" href="#helpen">Naar de inhoud</a>
@@ -318,6 +318,25 @@
           </figure>
         </article>
       </div>
+
+      <article class="biz week reveal">
+        <div>
+          <ul class="tags">
+            <li class="tag">{{ t.weekplanning.label | escape }}</li>
+            <li class="tag status">{{ t.weekplanning.status | escape }}</li>
+          </ul>
+          <h3><a href="https://weekplanning.domeinstam.nl/">{{ t.weekplanning.naam | escape }}</a></h3>
+          <p class="slogan">{{ t.weekplanning.slogan | escape }}</p>
+          {%- for a in t.weekplanning.alineas %}
+          <p class="desc">{{ a | escape }}</p>
+          {%- endfor %}
+          <span class="cta" aria-hidden="true">{{ t.weekplanning.knop | escape }} <span class="arr">→</span></span>
+        </div>
+        <figure class="sheet">
+          <img src="img/weekplanning.png" width="1360" height="1137" loading="lazy" decoding="async"
+            alt="Voor- en achterkant van Weekplanning: de week met afspraken, feestdagen en trainingen uit Luritma, en de takenlijst met to-do's per onderwerp.">
+        </figure>
+      </article>
 
       <article class="biz reveal">
         <div>

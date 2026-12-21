@@ -34,9 +34,9 @@ restavia:
 weekplanning:
   label: Planning
   status: Online
-  naam: Weekplanning
-  slogan: Voorkant je week, achterkant je to-do.
-  tekst: "Een slimme weekplanning op één A4. Weeknummers en feestdagen staan er al op, afspraken zet je met één klik op het juiste uur en je vaste weekpatroon komt elke week vanzelf terug. Op de achterkant staan je to-do-lijsten: wat niet af is, schuift mee naar de volgende week, en een actie met @di 14:00 staat vanzelf op dinsdag om twee uur. Werkt direct in je browser, en met inloggen op al je apparaten."
+  naam: "Weekplanning: de magische weekplanning op één A4"
+  slogan: Voorkant je week, achterkant je to-do's, alles op één A4.
+  tekst: "De magische weekplanning haalt vanzelf binnen wat ertoe doet: trainingen uit Luritma met een sportsymbool, schoolvakanties, feestdagen en afspraken uit je eigen agenda. Koppel Outlook of Google Agenda, dan blijven je afspraken twee kanten op gelijk, en er raakt nooit iets kwijt. Plan een afspraak door met de muis een stuk tijd te slepen. Inloggen kan met Google, Microsoft of e-mail. Je planning is alleen van jou: geen advertenties, geen trackers."
   knop: Open Weekplanning
 onlysun:
   label: Zonne-energie

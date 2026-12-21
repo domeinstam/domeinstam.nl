@@ -34,9 +34,16 @@ restavia:
 weekplanning:
   label: Planning
   status: Online
-  naam: "Weekplanning: de magische weekplanning op één A4"
-  slogan: Voorkant je week, achterkant je to-do's, alles op één A4.
-  tekst: "De magische weekplanning haalt vanzelf binnen wat ertoe doet: trainingen uit Luritma met een sportsymbool, schoolvakanties, feestdagen en afspraken uit je eigen agenda. Koppel Outlook of Google Agenda, dan blijven je afspraken twee kanten op gelijk, en er raakt nooit iets kwijt. Plan een afspraak door met de muis een stuk tijd te slepen. Inloggen kan met Google, Microsoft of e-mail. Je planning is alleen van jou: geen advertenties, geen trackers."
+  naam: De magische weekplanning op één A4
+  slogan: Meer overzicht in je week, meer rust in je hoofd.
+  tekst: |-
+    Je afspraken, werkzaamheden en to-do's overzichtelijk bij elkaar. De voorkant van je A4 toont je weekplanning, de achterkant je takenlijst. Alles digitaal bij te houden én eenvoudig af te drukken.
+
+    Koppel je Google Agenda of Outlook en houd je afspraken automatisch gesynchroniseerd. Ook feestdagen, schoolvakanties en trainingen uit Luritma krijgen hun plek. Nieuwe afspraken plan je eenvoudig door een tijdvak te selecteren.
+
+    Zo combineer je het gemak van een digitale agenda met de rust van een overzichtelijke papieren planning.
+
+    Je planning blijft van jou. Geen advertenties, geen trackers.
   knop: Open Weekplanning
 onlysun:
   label: Zonne-energie
